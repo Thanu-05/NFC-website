@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { footerNav, site } from "@/config/site";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
+import { Logo } from "@/components/ui/Logo";
 import { RegionSelect } from "./RegionSelect";
 
 export function Footer() {
@@ -10,7 +11,7 @@ export function Footer() {
       <div className="container">
         <div className="footer__top">
           <div className="footer__brand">
-            <Link href="/" className="logo" aria-label="Onxcard home">ONXCARD</Link>
+            <Logo tone="light" />
             <p>
               A digital identity platform for professionals and businesses. Thoughtfully connecting people in Canada and Sri Lanka.
             </p>

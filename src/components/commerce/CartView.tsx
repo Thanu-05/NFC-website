@@ -62,7 +62,7 @@ export function CartView() {
             const price = product.prices[region.code];
             return (
               <li key={product.slug} className="cart__line">
-                <div className="cart__thumb"><CardVisual finish={product.finish} image={product.image} /></div>
+                <div className="cart__thumb"><CardVisual finish={product.finish} image={product.image} sizes="120px" /></div>
                 <div style={{ display: "grid", gap: "0.4rem" }}>
                   <Link href={`/shop/${product.slug}`} className="h4">{product.name}</Link>
                   {!product.availableIn.includes(region.code) && <span className="field__error">Not available in {region.country}</span>}

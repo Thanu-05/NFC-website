@@ -5,7 +5,7 @@ export function DesktopProfile() {
     <Browser url="onxcard.link/amara" label="Illustration of a Onxcard profile on a desktop browser">
       <div className="desktop-profile" aria-hidden="true">
         <div className="desktop-profile__side">
-          <span className="small" style={{ letterSpacing: "0.3em", opacity: 0.6 }}>ONXCARD</span>
+          <span className="brand-mark" style={{ width: 56, opacity: 0.7 }} />
           <span className="h3">Amara Perera</span>
           <span className="small" style={{ opacity: 0.7 }}>Brand Strategist · Toronto</span>
         </div>

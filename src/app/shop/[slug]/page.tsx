@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { site } from "@/config/site";
 import { getProduct, products } from "@/data/products";
 import { Price } from "@/components/commerce/Price";
+import { ProductGallery } from "@/components/commerce/ProductGallery";
 import { ProductPurchase } from "@/components/commerce/ProductPurchase";
 import { CollectionCard } from "@/components/commerce/CollectionCard";
 import { Icon } from "@/components/ui/Icon";
@@ -63,7 +64,11 @@ export default async function ProductPage({ params }: Props) {
         </nav>
         <div className="product">
           <div className="product__media">
-            <CardVisual finish={product.finish} image={product.image} alt={`${product.name} card`} />
+            {product.designs.length ? (
+              <ProductGallery name={product.name} designs={product.designs} />
+            ) : (
+              <CardVisual finish={product.finish} image={product.image} alt={`${product.name} card`} />
+            )}
             {!product.image && <span className="media-caption" style={{ left: 20, bottom: 16 }}>Illustrative render. Product photography to follow.</span>}
           </div>
 
