@@ -2,16 +2,20 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import type { Product } from "@/data/products";
+import { getDesign, type Product } from "@/data/products";
 import { useCart } from "@/lib/cart-context";
 import { useRegion } from "@/lib/region-context";
+import { ColourPicker } from "./ColourPicker";
+import { useProductDesign } from "./ProductDesign";
 import { Notice } from "@/components/ui/primitives";
 
 export function ProductPurchase({ product }: { product: Product }) {
   const { region } = useRegion();
   const { add } = useCart();
+  const { colour, select } = useProductDesign();
   const [qty, setQty] = useState(1);
-  const [added, setAdded] = useState(false);
+  const [added, setAdded] = useState<string | null>(null);
+  const design = getDesign(product, colour);
 
   if (!product.availableIn.includes(region.code)) {
     return <Notice>{product.name} is not currently available in {region.country}. <Link href="/contact" className="text-link">Contact us</Link></Notice>;
@@ -32,6 +36,7 @@ export function ProductPurchase({ product }: { product: Product }) {
 
   return (
     <div className="purchase">
+      {design && <ColourPicker designs={product.designs} value={design.id} onChange={(id) => select(id)} />}
       <div className="purchase__row">
         <div className="qty" role="group" aria-label="Quantity">
           <button type="button" onClick={() => set(qty - 1)} aria-label="Decrease quantity">−</button>
@@ -42,15 +47,15 @@ export function ProductPurchase({ product }: { product: Product }) {
           type="button"
           className="btn btn--primary"
           onClick={() => {
-            add(product.slug, qty);
-            setAdded(true);
+            add(product.slug, qty, design?.id);
+            setAdded(design ? `${product.name} in ${design.label.toLowerCase()}` : product.name);
           }}
         >
           Add to Cart
         </button>
       </div>
       <p aria-live="polite" className="small muted">
-        {added && <>Added to your bag. <Link href="/cart" className="text-link">View bag</Link></>}
+        {added && <>{added} added to your bag. <Link href="/cart" className="text-link">View bag</Link></>}
       </p>
     </div>
   );

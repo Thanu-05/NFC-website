@@ -27,7 +27,8 @@ export default function PrivacyPage() {
           <ul>
             <li><strong>Information you give us</strong>, such as your name, email and message when you contact us, request a quote or subscribe to our newsletter.</li>
             <li><strong>Profile information</strong> you choose to publish on your Onxcard profile.</li>
-            <li><strong>Order information</strong> needed to fulfil and deliver purchases, processed by our payment and delivery partners.</li>
+            <li><strong>Order information</strong> needed to fulfil and deliver purchases, processed by our payment and delivery partners. Orders placed through WhatsApp are also handled under WhatsApp&rsquo;s own privacy policy.</li>
+            <li><strong>Approximate location</strong>: our hosting provider works out your country from your IP address so we can suggest a delivery country and currency. You can change it, and we do not store your IP address for this purpose.</li>
             <li><strong>Technical information</strong>, such as device and browser data, needed to operate and secure the website.</li>
           </ul>
 

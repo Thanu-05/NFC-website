@@ -15,6 +15,7 @@ export function Footer() {
             <p>
               A digital identity platform for professionals and businesses. Thoughtfully connecting people in Canada and Sri Lanka.
             </p>
+            <p><a href={`mailto:${site.supportEmail}`} className="text-link">{site.supportEmail}</a></p>
           </div>
           {footerNav.map((group) => (
             <nav key={group.title} aria-label={group.title}>

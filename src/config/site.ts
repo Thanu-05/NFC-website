@@ -7,6 +7,9 @@
 export const site = {
   name: "ONXCARD",
   legalName: null as string | null, // e.g. "Onxcard Technologies Inc."
+  supportEmail: "support@onxcard.com",
+  /** Order numbers in wa.me format: country code first, digits only. */
+  whatsapp: { LK: "94725856101", CA: "14375518683" },
   tagline: "Your Identity. Beyond the Card.",
   secondaryTagline: "One Tap. A Lasting Impression.",
   description:
