@@ -25,7 +25,7 @@ Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_SITE_URL` before deploy
 | Design tokens (colour, type, spacing, motion) | `src/styles/tokens.css` |
 
 ### Placeholders on purpose
-Nothing unconfirmed is invented. Prices, materials, shipping rates and estimates, contact emails and phones, social links, the legal entity and parts of the legal pages are `null`/empty. They render as a dashed **"To be confirmed"** marker. Search the site for that marker before launch.
+Nothing unconfirmed is invented. Prices, materials, shipping rates and estimates, contact phone numbers, social links, the legal entity and parts of the legal pages are `null`/empty. They render as a dashed **"To be confirmed"** marker. Search the site for that marker before launch.
 
 - **Prices** are set per region, in minor units (`prices: { CA: 4900, LK: 1500000 }`). There is deliberately no currency conversion.
 - **Photography**: put images in `/public/products/…` and set `image` on the product. Until then an illustrative CSS render is shown and labelled as such.
@@ -36,7 +36,8 @@ Nothing unconfirmed is invented. Prices, materials, shipping rates and estimates
 | Area | Status | How to connect |
 | --- | --- | --- |
 | Forms (contact, quote, newsletter) | Validated server-side, with honeypot, origin check and rate limit. Responds "not yet connected" until configured. | Set `FORM_WEBHOOK_URL` (and optionally `FORM_WEBHOOK_SECRET` for an HMAC signature). See `src/app/api/forms/[form]/route.ts`. |
-| Checkout / payments / tax / shipping rates | The cart works and is saved on the device. Checkout is disabled with a "requires integration" notice. | Implement `CheckoutProvider` in `src/lib/commerce/checkout.ts` (e.g. Stripe for CA, PayHere for LK) and register it. |
+| Orders | The cart opens WhatsApp with the order filled in. Delivery to Sri Lanka goes to the Sri Lankan number, everywhere else to the Canadian one (`whatsapp` in `src/config/site.ts`). The country is suggested from the IP address on Vercel, Cloudflare or Netlify (`/api/country`), and from the time zone elsewhere. | Send a test order to each number. |
+| Online payments / tax / shipping rates | Not connected. | Implement `CheckoutProvider` in `src/lib/commerce/checkout.ts` (e.g. Stripe for CA, PayHere for LK) and register it. A "Pay online" button then appears in the cart. |
 | Customer accounts | `/account` explains that it requires integration. | Add an auth provider. |
 | Rate limiting | In-memory, per instance. | Use a shared store (e.g. Redis) when running more than one instance. |
 

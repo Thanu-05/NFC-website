@@ -1,3 +1,5 @@
+import { site } from "@/config/site";
+
 /**
  * Regional configuration. Add a market by adding an entry here — every
  * region-aware component (selector, prices, shipping, contact) reads from it.
@@ -42,7 +44,7 @@ export const regions: Record<RegionCode, Region> = {
     locale: "en-CA",
     timeZone: "America/Toronto",
     city: "Toronto",
-    email: null,
+    email: site.supportEmail,
     phone: null,
     address: null,
     hours: { days: [1, 2, 3, 4, 5], open: 9, close: 17 },
@@ -59,7 +61,7 @@ export const regions: Record<RegionCode, Region> = {
     locale: "en-LK",
     timeZone: "Asia/Colombo",
     city: "Colombo",
-    email: null,
+    email: site.supportEmail,
     phone: null,
     address: null,
     hours: { days: [1, 2, 3, 4, 5], open: 9, close: 17 },

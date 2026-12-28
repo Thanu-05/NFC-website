@@ -34,6 +34,7 @@ const organizationLd = {
   logo: `${site.url}/brand/onx-mark-black.png`,
   slogan: site.tagline,
   description: site.description,
+  contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: site.supportEmail },
   areaServed: regionList.map((r) => ({ "@type": "Country", name: r.country })),
   sameAs: Object.values(site.social).filter(Boolean),
 };

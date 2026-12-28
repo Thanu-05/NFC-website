@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { site } from "@/config/site";
 import { getProduct, products } from "@/data/products";
 import { Price } from "@/components/commerce/Price";
+import { ProductDesignProvider } from "@/components/commerce/ProductDesign";
 import { ProductGallery } from "@/components/commerce/ProductGallery";
 import { ProductPurchase } from "@/components/commerce/ProductPurchase";
 import { CollectionCard } from "@/components/commerce/CollectionCard";
@@ -62,6 +63,7 @@ export default async function ProductPage({ params }: Props) {
             <li aria-current="page">{product.name}</li>
           </ol>
         </nav>
+        <ProductDesignProvider key={product.slug} initialColour={product.designs[0]?.id ?? ""}>
         <div className="product">
           <div className="product__media">
             {product.designs.length ? (
@@ -126,6 +128,7 @@ export default async function ProductPage({ params }: Props) {
             </section>
           </div>
         </div>
+        </ProductDesignProvider>
       </div>
 
       <section className="section section--surface" aria-labelledby="more">

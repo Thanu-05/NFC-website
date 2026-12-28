@@ -18,7 +18,7 @@ export type Product = {
   benefits: string[];
   /** Main card artwork in /public. null falls back to an illustrative render. */
   image: string | null;
-  /** Artwork shown in the product gallery. Empty until designs are supplied. */
+  /** Card colours, shown in the gallery and offered at purchase. The first is the default. */
   designs: CardDesign[];
   /** Price per region in minor units (cents). null = not yet confirmed. */
   prices: Record<RegionCode, number | null>;
@@ -125,4 +125,9 @@ export const products: Product[] = [
 
 export function getProduct(slug: string) {
   return products.find((p) => p.slug === slug);
+}
+
+/** The product's design for a colour, falling back to its default. Undefined if it has no designs. */
+export function getDesign(product: Product, colour?: string) {
+  return product.designs.find((d) => d.id === colour) ?? product.designs[0];
 }

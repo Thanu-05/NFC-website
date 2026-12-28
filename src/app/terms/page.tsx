@@ -27,7 +27,7 @@ export default function TermsPage() {
           <p>A Onxcard card shares a link to your digital profile. Product descriptions, images and features are presented as accurately as possible. Product images may be illustrative renders. Features marked &ldquo;In development&rdquo; are not yet available and are not part of any purchase.</p>
 
           <h2>3. Orders and pricing</h2>
-          <p>Prices are set separately for each market and shown in local currency (CAD or LKR). Taxes and delivery charges are shown at checkout. Order acceptance, cancellation and payment terms: <Tbc /></p>
+          <p>Prices are set separately for each market and shown in local currency (CAD or LKR). Orders are placed through WhatsApp, where we confirm the price, taxes and delivery charges with you before you pay. Order acceptance, cancellation and payment terms: <Tbc /></p>
 
           <h2>4. Delivery, returns and refunds</h2>
           <p>See <Link href="/shipping-returns">Shipping and Returns</Link>.</p>
