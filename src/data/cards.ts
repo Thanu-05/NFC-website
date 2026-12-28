@@ -10,6 +10,8 @@ const design = (file: string, label: string): CardDesign => ({
 export const cardDesigns = {
   essentialBlack: design("essential-black", "Black"),
   essentialWhite: design("essential-white", "White"),
+  essentialBlue: design("essential-blue", "Blue"),
   businessBlack: design("business-black", "Black"),
   businessWhite: design("business-white", "White"),
+  businessBlue: design("business-blue", "Blue"),
 };

@@ -33,9 +33,9 @@ export default function BusinessPage() {
       <section className="section section--surface" aria-labelledby="biz-features">
         <div className="container split">
           <div className="biz-visual reveal" role="img" aria-label="Illustrative render of company-branded Onxcard cards">
-            <CardVisual image={cardDesigns.businessBlack.back} sizes="(min-width: 900px) 30vw, 58vw" />
-            <CardVisual image={cardDesigns.businessWhite.front} sizes="(min-width: 900px) 30vw, 58vw" />
             <CardVisual image={cardDesigns.businessBlack.front} sizes="(min-width: 900px) 30vw, 58vw" />
+            <CardVisual image={cardDesigns.businessWhite.front} sizes="(min-width: 900px) 30vw, 58vw" />
+            <CardVisual image={cardDesigns.businessBlue.front} sizes="(min-width: 900px) 30vw, 58vw" />
           </div>
           <div className="split__copy">
             <h2 className="h2" id="biz-features">A standard for every introduction.</h2>

@@ -226,8 +226,8 @@
 .product__media { position: relative; border-radius: var(--radius-lg); background: var(--surface); aspect-ratio: 1 / 1; display: grid; place-items: center; padding: 16%; }
 @media (min-width: 1000px) { .product__media { position: sticky; top: calc(var(--header-h) + var(--space-5)); } }
 .product__media > .card-visual { transform: rotate(-6deg); }
-.product__thumbs { position: absolute; left: 0; right: 0; bottom: 20px; display: flex; justify-content: center; gap: var(--space-2); }
-.product__thumbs button { width: clamp(56px, 16%, 88px); padding: 6px; border: 1px solid transparent; border-radius: var(--radius-sm); background: transparent; transition: border-color var(--dur-fast); }
+.product__thumbs { position: absolute; left: 12px; right: 12px; bottom: 20px; display: flex; justify-content: center; gap: var(--space-2); }
+.product__thumbs button { flex: 0 1 88px; min-width: 0; padding: clamp(3px, 1%, 6px); border: 1px solid transparent; border-radius: var(--radius-sm); background: transparent; transition: border-color var(--dur-fast); }
 .product__thumbs button:hover { border-color: var(--silver); }
 .product__thumbs button[aria-pressed="true"] { border-color: var(--black); }
 .product__thumbs .card-visual { box-shadow: 0 0 0 1px rgb(16 16 16 / 8%); }
