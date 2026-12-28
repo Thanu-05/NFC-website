@@ -36,7 +36,7 @@ export function Header() {
   return (
     <header className={`header${scrolled || open ? " is-scrolled" : ""}`}>
       <div className="container header__inner">
-        <Link href="/" className="logo" aria-label="Klyro home">KLYRO</Link>
+        <Link href="/" className="logo" aria-label="Onxcard home">ONXCARD</Link>
 
         <nav className="nav" aria-label="Primary">
           <ul>

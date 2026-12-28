@@ -5,7 +5,7 @@ import { breadcrumbLd, JsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Frequently Asked Questions",
-  description: "Answers to common questions about Klyro cards, digital profiles, NFC and QR sharing, orders and business solutions.",
+  description: "Answers to common questions about Onxcard cards, digital profiles, NFC and QR sharing, orders and business solutions.",
   path: "/faq",
 });
 

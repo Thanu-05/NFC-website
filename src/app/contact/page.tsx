@@ -6,7 +6,7 @@ import { breadcrumbLd, JsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Contact",
-  description: "Get in touch with Klyro in Canada or Sri Lanka about orders, business solutions or custom designs.",
+  description: "Get in touch with Onxcard in Canada or Sri Lanka about orders, business solutions or custom designs.",
   path: "/contact",
 });
 

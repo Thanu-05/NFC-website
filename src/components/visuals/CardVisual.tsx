@@ -26,7 +26,7 @@ export function CardVisual({
     <div className={`card-visual card-visual--${finish}`} role={alt ? "img" : undefined} aria-label={alt || undefined} aria-hidden={alt ? undefined : true}>
       <div className="card-visual__face">
         <div className="card-visual__row">
-          <span className="card-visual__mark">KLYRO</span>
+          <span className="card-visual__mark">ONXCARD</span>
           <Icon name="nfc" className="card-visual__nfc" />
         </div>
         <div className="card-visual__row">

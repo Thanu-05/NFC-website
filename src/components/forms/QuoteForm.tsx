@@ -8,7 +8,7 @@ import { ConsentField, Honeypot, SelectField, TextArea, TextField } from "./Fiel
 import { FormStatus, SubmitButton } from "./FormStatus";
 import { useFormSubmit } from "./useFormSubmit";
 
-const interests = ["Klyro Business", "Klyro Custom", "Not sure yet"];
+const interests = ["Onxcard Business", "Onxcard Custom", "Not sure yet"];
 const regionOptions = [...regionList.map((r) => ({ value: r.code, label: r.country })), { value: "Other", label: "Elsewhere" }];
 
 export function QuoteForm() {
@@ -30,7 +30,7 @@ export function QuoteForm() {
       </div>
       <TextArea name="message" label="Tell us about your requirements" optional error={errors.message} />
       <ConsentField error={errors.consent}>
-        I agree that Klyro may use these details to prepare a quote, as described in the <Link href="/privacy" style={{ textDecoration: "underline" }}>Privacy Policy</Link>.
+        I agree that Onxcard may use these details to prepare a quote, as described in the <Link href="/privacy" style={{ textDecoration: "underline" }}>Privacy Policy</Link>.
       </ConsentField>
       <Honeypot />
       <div><SubmitButton state={state}>Request a quote</SubmitButton></div>

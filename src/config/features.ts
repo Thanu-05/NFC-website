@@ -1,5 +1,5 @@
 /**
- * Single source of truth for what the Klyro platform does TODAY versus what is
+ * Single source of truth for what the Onxcard platform does TODAY versus what is
  * in development. The site never advertises a feature as available unless its
  * status here is "available". Review this file before launch.
  */

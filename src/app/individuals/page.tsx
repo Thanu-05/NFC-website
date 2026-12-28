@@ -42,7 +42,7 @@ export default function IndividualsPage() {
       <section className="section" aria-labelledby="profile-title">
         <div className="container split">
           <div style={{ maxWidth: 300, margin: "0 auto", width: "70%" }} className="reveal">
-            <Phone label="Illustration of a sample Klyro profile on a smartphone"><ProfileScreen /></Phone>
+            <Phone label="Illustration of a sample Onxcard profile on a smartphone"><ProfileScreen /></Phone>
           </div>
           <div className="split__copy">
             <h2 className="h2" id="profile-title">Your identity, beyond the card.</h2>
@@ -57,7 +57,7 @@ export default function IndividualsPage() {
         <div className="container">
           <SectionHead id="ind-collections" eyebrow="Collections" title="Choose your expression." />
           <div className="collection-grid">
-            {products.filter((p) => p.audience === "individual" || p.slug === "klyro-custom").map((p) => <CollectionCard key={p.slug} product={p} />)}
+            {products.filter((p) => p.audience === "individual" || p.slug === "wzcard-custom").map((p) => <CollectionCard key={p.slug} product={p} />)}
           </div>
         </div>
       </section>

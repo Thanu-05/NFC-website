@@ -1,6 +1,6 @@
-# KLYRO — Website
+# ONXCARD — Website
 
-Marketing site and storefront for **KLYRO**: *Your Identity. Beyond the Card.*
+Marketing site and storefront for **ONXCARD**: *Your Identity. Beyond the Card.*
 
 Built with Next.js (App Router) + TypeScript and plain CSS design tokens. No other runtime dependencies.
 

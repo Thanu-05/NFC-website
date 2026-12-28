@@ -10,7 +10,7 @@ export function Footer() {
       <div className="container">
         <div className="footer__top">
           <div className="footer__brand">
-            <Link href="/" className="logo" aria-label="Klyro home">KLYRO</Link>
+            <Link href="/" className="logo" aria-label="Onxcard home">ONXCARD</Link>
             <p>
               A digital identity platform for professionals and businesses. Thoughtfully connecting people in Canada and Sri Lanka.
             </p>

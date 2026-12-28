@@ -2,10 +2,10 @@ import { Browser } from "./Phone";
 
 export function DesktopProfile() {
   return (
-    <Browser url="klyro.link/amara" label="Illustration of a Klyro profile on a desktop browser">
+    <Browser url="onxcard.link/amara" label="Illustration of a Onxcard profile on a desktop browser">
       <div className="desktop-profile" aria-hidden="true">
         <div className="desktop-profile__side">
-          <span className="small" style={{ letterSpacing: "0.3em", opacity: 0.6 }}>KLYRO</span>
+          <span className="small" style={{ letterSpacing: "0.3em", opacity: 0.6 }}>ONXCARD</span>
           <span className="h3">Amara Perera</span>
           <span className="small" style={{ opacity: 0.7 }}>Brand Strategist · Toronto</span>
         </div>
@@ -31,7 +31,7 @@ const bars = [28, 42, 36, 55, 48, 62, 58, 70, 64, 78, 72, 86];
 /** Illustrative analytics dashboard. Shows no real or fabricated figures. */
 export function DashboardMockup() {
   return (
-    <Browser url="app.klyro — insights" label="Illustrative dashboard design for profile insights, in development">
+    <Browser url="app.onxcard — insights" label="Illustrative dashboard design for profile insights, in development">
       <div className="dash" aria-hidden="true">
         <div className="dash__head">
           <span>Insights</span>

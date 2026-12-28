@@ -25,13 +25,13 @@ export default function BusinessPage() {
       <PageHero crumbs={crumbs} eyebrow="For business" title={<>One Brand. One Platform. <span className="accent">Every Connection.</span></>} lede="Give every member of your team a consistent, professional digital identity that reflects your company with precision.">
         <div className="btn-row">
           <ButtonLink href="#quote" arrow>Request a Custom Quote</ButtonLink>
-          <ButtonLink href="/shop/klyro-business" variant="ghost">View Klyro Business</ButtonLink>
+          <ButtonLink href="/shop/wzcard-business" variant="ghost">View Onxcard Business</ButtonLink>
         </div>
       </PageHero>
 
       <section className="section section--surface" aria-labelledby="biz-features">
         <div className="container split">
-          <div className="biz-visual reveal" role="img" aria-label="Illustrative render of company-branded Klyro cards">
+          <div className="biz-visual reveal" role="img" aria-label="Illustrative render of company-branded Onxcard cards">
             <CardVisual finish="business" /><CardVisual finish="business" /><CardVisual finish="business" />
           </div>
           <div className="split__copy">

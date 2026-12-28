@@ -4,7 +4,7 @@ import { breadcrumbLd, JsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Our Story",
-  description: "Klyro brings physical simplicity and digital possibilities together, helping people make every introduction more meaningful.",
+  description: "Onxcard brings physical simplicity and digital possibilities together, helping people make every introduction more meaningful.",
   path: "/our-story",
 });
 
@@ -26,10 +26,10 @@ export default function OurStoryPage() {
             We believe the way we connect should evolve with the way we live and work.
           </p>
           <p className="lede" style={{ fontSize: "var(--fs-md)" }}>
-            Klyro brings physical simplicity and digital possibilities together, helping people make every introduction more meaningful. The card is only the beginning. It opens a digital identity that grows with you.
+            Onxcard brings physical simplicity and digital possibilities together, helping people make every introduction more meaningful. The card is only the beginning. It opens a digital identity that grows with you.
           </p>
           <p className="lede" style={{ fontSize: "var(--fs-md)" }}>
-            We serve professionals and businesses across Canada and Sri Lanka, and we are building Klyro to grow with the people who use it.
+            We serve professionals and businesses across Canada and Sri Lanka, and we are building Onxcard to grow with the people who use it.
           </p>
         </div>
       </section>

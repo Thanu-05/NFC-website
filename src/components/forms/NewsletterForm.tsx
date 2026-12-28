@@ -20,7 +20,7 @@ export function NewsletterForm({ dark = false }: { dark?: boolean }) {
         <SubmitButton state={state} light={dark}>Subscribe</SubmitButton>
         <label className="check">
           <input type="checkbox" name="consent" value="yes" required aria-invalid={!!errors.consent} />
-          <span>I agree to receive emails from Klyro and can unsubscribe at any time. See our <Link href="/privacy" style={{ textDecoration: "underline" }}>Privacy Policy</Link>.</span>
+          <span>I agree to receive emails from Onxcard and can unsubscribe at any time. See our <Link href="/privacy" style={{ textDecoration: "underline" }}>Privacy Policy</Link>.</span>
         </label>
       </div>
       {(errors.email || errors.consent) && <span className="field__error" id={`${id}-err`}>{errors.email ?? errors.consent}</span>}

@@ -2,7 +2,7 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
-const STORAGE_KEY = "klyro.cart.v1";
+const STORAGE_KEY = "wzcard.cart.v1";
 
 export type CartLine = { slug: string; quantity: number };
 

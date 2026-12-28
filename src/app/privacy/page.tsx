@@ -6,7 +6,7 @@ import { breadcrumbLd, JsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
-  description: "How Klyro collects, uses and protects personal information in Canada and Sri Lanka.",
+  description: "How Onxcard collects, uses and protects personal information in Canada and Sri Lanka.",
   path: "/privacy",
 });
 
@@ -21,12 +21,12 @@ export default function PrivacyPage() {
           <Notice><strong>Draft for legal review.</strong> This policy is a structured starting point, not legal advice. Have it reviewed against Canada&rsquo;s PIPEDA (and applicable provincial law) and Sri Lanka&rsquo;s Personal Data Protection Act, No. 9 of 2022, before launch.</Notice>
 
           <h2>Who we are</h2>
-          <p>{site.legalName ?? <Tbc>Legal entity name</Tbc>} (&ldquo;Klyro&rdquo;, &ldquo;we&rdquo;) operates this website and the Klyro digital identity platform in Canada and Sri Lanka.</p>
+          <p>{site.legalName ?? <Tbc>Legal entity name</Tbc>} (&ldquo;Onxcard&rdquo;, &ldquo;we&rdquo;) operates this website and the Onxcard digital identity platform in Canada and Sri Lanka.</p>
 
           <h2>Information we collect</h2>
           <ul>
             <li><strong>Information you give us</strong>, such as your name, email and message when you contact us, request a quote or subscribe to our newsletter.</li>
-            <li><strong>Profile information</strong> you choose to publish on your Klyro profile.</li>
+            <li><strong>Profile information</strong> you choose to publish on your Onxcard profile.</li>
             <li><strong>Order information</strong> needed to fulfil and deliver purchases, processed by our payment and delivery partners.</li>
             <li><strong>Technical information</strong>, such as device and browser data, needed to operate and secure the website.</li>
           </ul>
@@ -40,7 +40,7 @@ export default function PrivacyPage() {
           </ul>
 
           <h2>Contact exchange and visitor information</h2>
-          <p>Where Klyro features allow visitors to share their details with a profile owner, this happens only with the visitor&rsquo;s explicit consent. Details: <Tbc>To be confirmed when the feature launches</Tbc></p>
+          <p>Where Onxcard features allow visitors to share their details with a profile owner, this happens only with the visitor&rsquo;s explicit consent. Details: <Tbc>To be confirmed when the feature launches</Tbc></p>
 
           <h2>Information stored on your device</h2>
           <p>This website stores your selected country and shopping bag in your browser&rsquo;s local storage so they persist between visits. Analytics or advertising cookies: <Tbc>To be confirmed</Tbc></p>

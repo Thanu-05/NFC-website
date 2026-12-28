@@ -27,7 +27,7 @@ const pillars = [
 ] as const;
 
 const steps = [
-  { n: "01", title: "Tap", text: "Bring your Klyro card close to a compatible smartphone." },
+  { n: "01", title: "Tap", text: "Bring your Onxcard card close to a compatible smartphone." },
   { n: "02", title: "Connect", text: "Your digital identity opens instantly in the browser. No recipient app required." },
   { n: "03", title: "Remember", text: "Let people explore your work, save your details and connect with you." },
 ];
@@ -51,7 +51,7 @@ export default function Home() {
             </p>
             <div className="btn-row">
               <ButtonLink href="/shop" arrow>Explore the Collection</ButtonLink>
-              <ButtonLink href="/how-it-works" variant="ghost">Discover Klyro</ButtonLink>
+              <ButtonLink href="/how-it-works" variant="ghost">Discover Onxcard</ButtonLink>
             </div>
             <div className="hero__meta">
               <span><Icon name="nfc" /> One tap with NFC</span>
@@ -59,7 +59,7 @@ export default function Home() {
               <span><Icon name="phone" /> No app for recipients</span>
             </div>
           </div>
-          <div className="stage" role="img" aria-label="A Klyro card beside a smartphone displaying a digital identity profile">
+          <div className="stage" role="img" aria-label="A Onxcard card beside a smartphone displaying a digital identity profile">
             <div className="stage__phone"><Phone><ProfileScreen /></Phone></div>
             <div className="stage__card"><CardVisual finish="signature" /></div>
             <span className="stage__caption">Illustrative render</span>
@@ -72,11 +72,11 @@ export default function Home() {
         <div className="container">
           <div className="section__head section__head--split reveal">
             <div style={{ display: "grid", gap: "1.5rem" }}>
-              <p className="eyebrow">Klyro</p>
+              <p className="eyebrow">Onxcard</p>
               <h2 className="h2" id="intro-title">Not Just a Card. A Better Way to Connect.</h2>
             </div>
             <p className="lede">
-              Your professional identity deserves more than a piece of paper. Klyro brings your contact information, professional presence and digital world together in one seamless experience.
+              Your professional identity deserves more than a piece of paper. Onxcard brings your contact information, professional presence and digital world together in one seamless experience.
             </p>
           </div>
           <div className="grid-3">
@@ -132,7 +132,7 @@ export default function Home() {
           <div className="split">
             <div className="showcase reveal">
               <DesktopProfile />
-              <div className="showcase__phone"><Phone label="Illustration of a Klyro profile on a smartphone"><ProfileScreen /></Phone></div>
+              <div className="showcase__phone"><Phone label="Illustration of a Onxcard profile on a smartphone"><ProfileScreen /></Phone></div>
             </div>
             <div className="split__copy">
               <StatusLegend />
@@ -196,7 +196,7 @@ export default function Home() {
               <ButtonLink href="/business#quote" variant="ghost">Request a Custom Quote</ButtonLink>
             </div>
           </div>
-          <div className="biz-visual reveal" role="img" aria-label="Illustrative render of company-branded Klyro cards">
+          <div className="biz-visual reveal" role="img" aria-label="Illustrative render of company-branded Onxcard cards">
             <CardVisual finish="business" />
             <CardVisual finish="business" />
             <CardVisual finish="business" />
@@ -211,7 +211,7 @@ export default function Home() {
             <p className="eyebrow">Our story</p>
             <h2 className="h2" id="story-title">The Future of <span className="accent">First Impressions.</span></h2>
             <p className="lede" style={{ fontSize: "var(--fs-lg)", maxWidth: "48ch" }}>
-              We believe the way we connect should evolve with the way we live and work. Klyro brings physical simplicity and digital possibilities together, helping people make every introduction more meaningful.
+              We believe the way we connect should evolve with the way we live and work. Onxcard brings physical simplicity and digital possibilities together, helping people make every introduction more meaningful.
             </p>
             <div><TextLink href="/our-story">Discover Our Story</TextLink></div>
           </div>
@@ -224,7 +224,7 @@ export default function Home() {
           <p className="eyebrow">{site.secondaryTagline}</p>
           <h2 className="display" id="cta-title">Make Your Next Introduction Count.</h2>
           <p className="lede">Your identity deserves more than a business card.</p>
-          <ButtonLink href="/how-it-works" variant="light" arrow>Discover Klyro</ButtonLink>
+          <ButtonLink href="/how-it-works" variant="light" arrow>Discover Onxcard</ButtonLink>
         </div>
       </section>
     </>

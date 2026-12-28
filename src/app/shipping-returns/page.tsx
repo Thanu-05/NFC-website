@@ -7,7 +7,7 @@ import { breadcrumbLd, JsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Shipping and Returns",
-  description: "Shipping options, delivery estimates and returns for Klyro orders in Canada and Sri Lanka.",
+  description: "Shipping options, delivery estimates and returns for Onxcard orders in Canada and Sri Lanka.",
   path: "/shipping-returns",
 });
 
@@ -22,7 +22,7 @@ export default function ShippingPage() {
           <Notice><strong>Draft.</strong> Delivery estimates, rates and the returns policy are awaiting confirmation. Items marked &ldquo;To be confirmed&rdquo; are configured in <code>src/config/regions.ts</code>.</Notice>
 
           <h2>Where we ship</h2>
-          <p>Klyro currently delivers to {regionList.map((r) => r.country).join(" and ")}. Prices are set separately for each market and shown in local currency.</p>
+          <p>Onxcard currently delivers to {regionList.map((r) => r.country).join(" and ")}. Prices are set separately for each market and shown in local currency.</p>
 
           {regionList.map((r) => (
             <div key={r.code}>

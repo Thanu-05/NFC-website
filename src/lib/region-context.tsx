@@ -3,7 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { defaultRegion, isRegionCode, regions, type Region, type RegionCode } from "@/config/regions";
 
-const STORAGE_KEY = "klyro.region";
+const STORAGE_KEY = "wzcard.region";
 
 type RegionContextValue = { region: Region; setRegion: (code: RegionCode) => void };
 

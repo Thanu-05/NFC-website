@@ -75,7 +75,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ for
   const payload = JSON.stringify({ form, submittedAt: new Date().toISOString(), data: result.data });
   const headers: Record<string, string> = { "content-type": "application/json" };
   if (process.env.FORM_WEBHOOK_SECRET) {
-    headers["x-klyro-signature"] = createHmac("sha256", process.env.FORM_WEBHOOK_SECRET).update(payload).digest("hex");
+    headers["x-wzcard-signature"] = createHmac("sha256", process.env.FORM_WEBHOOK_SECRET).update(payload).digest("hex");
   }
 
   try {

@@ -5,16 +5,16 @@
  * visible "to confirm" markers so nothing invented ever reaches a customer.
  */
 export const site = {
-  name: "KLYRO",
-  legalName: null as string | null, // e.g. "Klyro Technologies Inc."
+  name: "ONXCARD",
+  legalName: null as string | null, // e.g. "Onxcard Technologies Inc."
   tagline: "Your Identity. Beyond the Card.",
   secondaryTagline: "One Tap. A Lasting Impression.",
   description:
-    "Klyro is a digital identity platform for professionals and businesses in Canada and Sri Lanka. Share your professional identity with a single tap.",
+    "Onxcard is a digital identity platform for professionals and businesses in Canada and Sri Lanka. Share your professional identity with a single tap.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
   social: {
-    instagram: null as string | null, // e.g. "https://www.instagram.com/klyro"
-    linkedin: null as string | null, // e.g. "https://www.linkedin.com/company/klyro"
+    instagram: null as string | null, // e.g. "https://www.instagram.com/onxcard"
+    linkedin: null as string | null, // e.g. "https://www.linkedin.com/company/onxcard"
   },
 } as const;
 

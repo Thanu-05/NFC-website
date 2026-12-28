@@ -25,7 +25,7 @@ export function ContactForm({ defaultTopic }: { defaultTopic?: string }) {
       </div>
       <TextArea name="message" label="Message" error={errors.message} />
       <ConsentField error={errors.consent}>
-        I agree that Klyro may use these details to respond to my enquiry, as described in the <Link href="/privacy" style={{ textDecoration: "underline" }}>Privacy Policy</Link>.
+        I agree that Onxcard may use these details to respond to my enquiry, as described in the <Link href="/privacy" style={{ textDecoration: "underline" }}>Privacy Policy</Link>.
       </ConsentField>
       <Honeypot />
       <div><SubmitButton state={state}>Send message</SubmitButton></div>
