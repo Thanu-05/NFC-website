@@ -1,4 +1,5 @@
 import type { RegionCode } from "@/config/regions";
+import { cardDesigns, type CardDesign } from "@/data/cards";
 
 /**
  * Product catalogue. Materials, specifications and prices are NOT invented:
@@ -15,8 +16,10 @@ export type Product = {
   summary: string;
   overview: string;
   benefits: string[];
-  /** Optional photography in /public. Falls back to an illustrative render. */
+  /** Main card artwork in /public. null falls back to an illustrative render. */
   image: string | null;
+  /** Artwork shown in the product gallery. Empty until designs are supplied. */
+  designs: CardDesign[];
   /** Price per region in minor units (cents). null = not yet confirmed. */
   prices: Record<RegionCode, number | null>;
   /** Markets where the product can be ordered. */
@@ -46,7 +49,8 @@ export const products: Product[] = [
     overview:
       "Everything you need to make a confident first impression. Onxcard Essential pairs a clean, understated card with a digital profile that keeps your details current long after the meeting ends.",
     benefits: ["Share your details with a single tap", "Update your profile at any time", "QR sharing included"],
-    image: null,
+    image: cardDesigns.essentialBlack.front,
+    designs: [cardDesigns.essentialBlack, cardDesigns.essentialWhite],
     prices: { CA: null, LK: null },
     availableIn: ["CA", "LK"],
     finishes: [],
@@ -65,6 +69,7 @@ export const products: Product[] = [
       "Onxcard Signature is for those who consider every detail. A more distinctive card, designed to be noticed, connected to a digital profile that reflects the care you bring to your work.",
     benefits: ["Premium card design", "A profile that reflects your standards", "QR sharing included"],
     image: null,
+    designs: [],
     prices: { CA: null, LK: null },
     availableIn: ["CA", "LK"],
     finishes: [],
@@ -82,7 +87,8 @@ export const products: Product[] = [
     overview:
       "Give every member of your team a consistent, professional way to introduce themselves and your company. Onxcard Business brings company-branded cards and employee profiles together under one standard.",
     benefits: ["Company-branded cards", "Consistent employee profiles", "Pricing tailored to your team"],
-    image: null,
+    image: cardDesigns.businessBlack.front,
+    designs: [cardDesigns.businessBlack, cardDesigns.businessWhite],
     prices: { CA: null, LK: null },
     availableIn: ["CA", "LK"],
     finishes: [],
@@ -104,6 +110,7 @@ export const products: Product[] = [
       "When your identity calls for something singular. Onxcard Custom is a collaborative process: we work with you to design a card and profile experience that is entirely your own.",
     benefits: ["Bespoke card design", "A personalised profile experience", "Guided design process"],
     image: null,
+    designs: [],
     prices: { CA: null, LK: null },
     availableIn: ["CA", "LK"],
     finishes: [],

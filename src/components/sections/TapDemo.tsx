@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { cardDesigns } from "@/data/cards";
 import { CardVisual } from "@/components/visuals/CardVisual";
 import { Phone, ProfileScreen, QrPattern } from "@/components/visuals/Phone";
 
@@ -64,7 +65,7 @@ export function TapDemo() {
             )}
           </Phone>
         </div>
-        <div className="tapdemo__card"><CardVisual finish="signature" /></div>
+        <div className="tapdemo__card"><CardVisual image={cardDesigns.essentialWhite.front} sizes="240px" /></div>
         <div className="tapdemo__qr"><QrPattern /></div>
       </div>
     </div>

@@ -27,9 +27,8 @@
   overflow: hidden; box-shadow: var(--shadow-lift); isolation: isolate;
 }
 .card-visual__face { position: absolute; inset: 0; padding: 7% 7.5%; display: flex; flex-direction: column; justify-content: space-between; }
-.card-visual__mark { font-family: var(--font-display); font-weight: 600; letter-spacing: 0.34em; font-size: clamp(0.7rem, 2.4cqw, 1.1rem); }
 .card-visual { container-type: inline-size; }
-.card-visual__mark { font-size: 5.2cqw; }
+.card-visual__mark { width: 17cqw; }
 .card-visual__row { display: flex; justify-content: space-between; align-items: flex-end; }
 .card-visual__name { font-size: 3.4cqw; letter-spacing: 0.06em; opacity: 0.9; }
 .card-visual__role { font-size: 2.4cqw; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.55; margin-top: 1.5cqw; }
@@ -40,6 +39,8 @@
   transform: translateX(-60%); transition: transform 1.4s var(--ease);
 }
 .card-visual:hover::after, .collection-card:hover .card-visual::after { transform: translateX(60%); }
+.card-visual--image { box-shadow: 0 0 0 1px rgb(16 16 16 / 8%), var(--shadow-lift); }
+.card-visual--image img { object-fit: cover; }
 .card-visual--essential { background: linear-gradient(150deg, #1d1d1c, #0d0d0d 70%); color: #e8e5de; }
 .card-visual--signature { background: linear-gradient(150deg, #191817, #070707 70%); color: var(--champagne-soft); box-shadow: inset 0 0 0 1px rgb(185 163 124 / 55%), var(--shadow-lift); }
 .card-visual--signature .card-visual__mark { color: var(--champagne); }
@@ -59,7 +60,7 @@
 /* Profile screen (inside phone) */
 .profile { height: 100%; display: flex; flex-direction: column; font-size: 4.2cqw; color: var(--text); }
 .profile__cover { height: 27%; background: linear-gradient(160deg, #262624, #101010); flex: none; position: relative; }
-.profile__cover::after { content: "ONXCARD"; position: absolute; right: 7%; top: 36%; font-family: var(--font-display); font-weight: 600; letter-spacing: 0.3em; font-size: 3.4cqw; color: rgb(243 241 236 / 50%); }
+.profile__cover::after { content: ""; position: absolute; right: 7%; top: 34%; width: 20cqw; aspect-ratio: 353 / 140; background: url("/brand/onx-mark-white.png") center / contain no-repeat; opacity: 0.7; }
 .profile__body { padding: 0 8% 8%; margin-top: -13cqw; position: relative; display: flex; flex-direction: column; gap: 4cqw; flex: 1; }
 .profile__avatar { width: 26cqw; height: 26cqw; border-radius: 50%; border: 1.2cqw solid var(--warm-white); background: radial-gradient(circle at 50% 38%, #c9bda6 0 22%, transparent 23%), radial-gradient(ellipse at 50% 100%, #b5a78d 0 45%, transparent 46%), #e3ded3; }
 .profile__name { font-family: var(--font-display); font-size: 7.4cqw; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
@@ -146,7 +147,6 @@
 .collection-card__media { aspect-ratio: 4 / 3; display: grid; place-items: center; padding: 14%; background: var(--surface); position: relative; }
 .collection-card__media .card-visual { transition: transform var(--dur-slow) var(--ease); transform: rotate(-6deg); }
 .collection-card:hover .collection-card__media .card-visual { transform: rotate(-3deg) translateY(-6px) scale(1.02); }
-.collection-card__media img { width: 100%; height: 100%; object-fit: cover; }
 .collection-card__body { padding: var(--space-6) var(--space-5); display: flex; flex-direction: column; gap: var(--space-4); }
 .collection-card__benefits { list-style: none; display: grid; gap: var(--space-2); font-size: var(--fs-sm); color: var(--text-soft); }
 .collection-card__benefits li { display: flex; gap: var(--space-2); }
@@ -225,7 +225,12 @@
 @media (min-width: 1000px) { .product { grid-template-columns: 1.15fr 1fr; gap: var(--space-9); align-items: start; } }
 .product__media { position: relative; border-radius: var(--radius-lg); background: var(--surface); aspect-ratio: 1 / 1; display: grid; place-items: center; padding: 16%; }
 @media (min-width: 1000px) { .product__media { position: sticky; top: calc(var(--header-h) + var(--space-5)); } }
-.product__media .card-visual { transform: rotate(-6deg); }
+.product__media > .card-visual { transform: rotate(-6deg); }
+.product__thumbs { position: absolute; left: 0; right: 0; bottom: 20px; display: flex; justify-content: center; gap: var(--space-2); }
+.product__thumbs button { width: clamp(56px, 16%, 88px); padding: 6px; border: 1px solid transparent; border-radius: var(--radius-sm); background: transparent; transition: border-color var(--dur-fast); }
+.product__thumbs button:hover { border-color: var(--silver); }
+.product__thumbs button[aria-pressed="true"] { border-color: var(--black); }
+.product__thumbs .card-visual { box-shadow: 0 0 0 1px rgb(16 16 16 / 8%); }
 .product__info { display: grid; gap: var(--space-6); }
 .product__price { font-family: var(--font-display); font-size: var(--fs-lg); }
 .product__block { display: grid; gap: var(--space-3); padding-top: var(--space-5); border-top: 1px solid var(--line); }

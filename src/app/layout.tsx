@@ -31,6 +31,7 @@ const organizationLd = {
   name: site.name,
   ...(site.legalName && { legalName: site.legalName }),
   url: site.url,
+  logo: `${site.url}/brand/onx-mark-black.png`,
   slogan: site.tagline,
   description: site.description,
   areaServed: regionList.map((r) => ({ "@type": "Country", name: r.country })),

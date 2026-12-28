@@ -6,6 +6,7 @@ import { CollectionCard } from "@/components/commerce/CollectionCard";
 import { TapDemo } from "@/components/sections/TapDemo";
 import { Icon } from "@/components/ui/Icon";
 import { ButtonLink, FeatureList, SectionHead, StatusBadge, StatusLegend, TextLink } from "@/components/ui/primitives";
+import { cardDesigns } from "@/data/cards";
 import { CardVisual } from "@/components/visuals/CardVisual";
 import { DashboardMockup, DesktopProfile } from "@/components/visuals/Mockups";
 import { Phone, ProfileScreen } from "@/components/visuals/Phone";
@@ -61,7 +62,7 @@ export default function Home() {
           </div>
           <div className="stage" role="img" aria-label="A Onxcard card beside a smartphone displaying a digital identity profile">
             <div className="stage__phone"><Phone><ProfileScreen /></Phone></div>
-            <div className="stage__card"><CardVisual finish="signature" /></div>
+            <div className="stage__card"><CardVisual image={cardDesigns.essentialBlack.front} sizes="(min-width: 640px) 372px, 60vw" preload /></div>
             <span className="stage__caption">Illustrative render</span>
           </div>
         </div>
@@ -197,9 +198,9 @@ export default function Home() {
             </div>
           </div>
           <div className="biz-visual reveal" role="img" aria-label="Illustrative render of company-branded Onxcard cards">
-            <CardVisual finish="business" />
-            <CardVisual finish="business" />
-            <CardVisual finish="business" />
+            <CardVisual image={cardDesigns.businessBlack.back} sizes="(min-width: 900px) 30vw, 58vw" />
+            <CardVisual image={cardDesigns.businessWhite.front} sizes="(min-width: 900px) 30vw, 58vw" />
+            <CardVisual image={cardDesigns.businessBlack.front} sizes="(min-width: 900px) 30vw, 58vw" />
           </div>
         </div>
       </section>

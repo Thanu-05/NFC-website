@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { primaryNav } from "@/config/site";
 import { useCart } from "@/lib/cart-context";
 import { Icon } from "@/components/ui/Icon";
+import { Logo } from "@/components/ui/Logo";
 import { RegionSelect } from "./RegionSelect";
 
 export function Header() {
@@ -36,7 +37,7 @@ export function Header() {
   return (
     <header className={`header${scrolled || open ? " is-scrolled" : ""}`}>
       <div className="container header__inner">
-        <Link href="/" className="logo" aria-label="Onxcard home">ONXCARD</Link>
+        <Logo />
 
         <nav className="nav" aria-label="Primary">
           <ul>
