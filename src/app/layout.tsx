@@ -1,12 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Inter_Tight, Instrument_Serif } from "next/font/google";
 import { site } from "@/config/site";
-import { regionList } from "@/config/regions";
-import { Footer } from "@/components/layout/Footer";
-import { Header } from "@/components/layout/Header";
-import { Providers } from "@/components/layout/Providers";
-import { RevealObserver } from "@/components/ui/RevealObserver";
-import { JsonLd } from "@/lib/seo";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -25,20 +19,6 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: "#f8f7f4", width: "device-width", initialScale: 1 };
 
-const organizationLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: site.name,
-  ...(site.legalName && { legalName: site.legalName }),
-  url: site.url,
-  logo: `${site.url}/brand/onx-mark-black.png`,
-  slogan: site.tagline,
-  description: site.description,
-  contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: site.supportEmail },
-  areaServed: regionList.map((r) => ({ "@type": "Country", name: r.country })),
-  sameAs: Object.values(site.social).filter(Boolean),
-};
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${interTight.variable} ${instrumentSerif.variable}`} suppressHydrationWarning>
@@ -46,14 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
       <body>
-        <a href="#main" className="skip-link">Skip to content</a>
-        <Providers>
-          <Header />
-          <main id="main">{children}</main>
-          <Footer />
-        </Providers>
-        <RevealObserver />
-        <JsonLd data={organizationLd} />
+        {children}
       </body>
     </html>
   );

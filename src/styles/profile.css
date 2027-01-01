@@ -1,0 +1,48 @@
+/* Customer profile (onxcard.com/<slug>). Colours come from the profile's theme. */
+.pcard { min-height: 100dvh; background: color-mix(in srgb, var(--p-soft) 28%, var(--p-bg)); color: var(--p-text); }
+.pcard__panel { max-width: 520px; margin-inline: auto; background: var(--p-bg); min-height: 100dvh; overflow: hidden; }
+@media (min-width: 560px) {
+  .pcard { padding-block: var(--space-7); }
+  .pcard__panel { min-height: 0; border-radius: var(--radius-lg); box-shadow: var(--shadow-lift); }
+}
+.pcard__cover { position: relative; aspect-ratio: 2 / 1; }
+.pcard__cover img { object-fit: cover; }
+.pcard__body { padding: 0 var(--space-5) var(--space-7); display: grid; gap: var(--space-6); }
+.pcard__body > * { min-width: 0; }
+.pcard__head { display: grid; justify-items: center; text-align: center; gap: var(--space-2); }
+.pcard__logo { position: relative; width: 148px; height: 148px; margin-top: -74px; margin-bottom: var(--space-3); border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 0 0 5px var(--p-bg), var(--shadow-soft); }
+.pcard__logo img { width: 112px; height: auto; }
+.pcard h1 { font-size: 2.25rem; font-weight: 600; }
+.pcard__role { font-weight: 500; color: var(--p-strong); }
+.pcard__tagline { font-size: var(--fs-sm); opacity: 0.8; }
+.pcard__badges { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); margin-top: var(--space-3); }
+.pcard__badges li { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 500; background: color-mix(in srgb, var(--p-soft) 30%, transparent); }
+.pcard__badges svg { width: 13px; height: 13px; color: var(--p-strong); }
+.pcard__actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+.pcard__btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: 52px; padding: var(--space-3) var(--space-4); border-radius: var(--radius); font-weight: 600; background: #fff; border: 1px solid color-mix(in srgb, var(--p-soft) 70%, transparent); transition: filter var(--dur-fast), border-color var(--dur-fast); }
+.pcard__btn svg { width: 20px; height: 20px; flex: none; }
+.pcard__btn:hover { border-color: var(--p-strong); }
+.pcard__btn--strong, .pcard__btn--soft { grid-column: 1 / -1; border-color: transparent; }
+.pcard__btn--strong { background: var(--p-strong); color: #fff; }
+.pcard__btn--soft { background: var(--p-soft); }
+.pcard__btn--strong:hover, .pcard__btn--soft:hover { filter: brightness(1.06); border-color: transparent; }
+.pcard__tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); margin-top: calc(var(--space-3) - var(--space-6)); }
+.pcard__tool { display: grid; justify-items: center; gap: 6px; padding: var(--space-3) var(--space-1); border-radius: var(--radius); font-size: var(--fs-xs); font-weight: 500; background: transparent; border: 1px solid color-mix(in srgb, var(--p-soft) 70%, transparent); transition: background var(--dur-fast); }
+.pcard__tool:hover { background: #fff; }
+.pcard__tool svg { width: 20px; height: 20px; color: var(--p-strong); }
+.pcard__status { min-height: 1.5em; margin-top: var(--space-2); text-align: center; font-size: var(--fs-sm); }
+.pcard h2 { margin-bottom: var(--space-4); font-family: var(--font-body); font-size: var(--fs-xs); font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--p-strong); }
+.pcard__about { display: grid; gap: var(--space-3); }
+.pcard__contacts { list-style: none; border-radius: var(--radius); background: #fff; border: 1px solid color-mix(in srgb, var(--p-soft) 45%, transparent); overflow: hidden; }
+.pcard__contacts li + li { border-top: 1px solid color-mix(in srgb, var(--p-soft) 35%, transparent); }
+.pcard__contacts a { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-4); transition: background var(--dur-fast); }
+.pcard__contacts a:hover { background: color-mix(in srgb, var(--p-soft) 14%, #fff); }
+.pcard__icon { flex: none; width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; color: var(--p-strong); background: color-mix(in srgb, var(--p-soft) 30%, #fff); }
+.pcard__icon svg { width: 18px; height: 18px; }
+.pcard__contact { flex: 1; min-width: 0; overflow-wrap: anywhere; line-height: 1.4; }
+.pcard__contact small { display: block; font-size: var(--fs-xs); opacity: 0.75; }
+.pcard__go { flex: none; width: 18px; height: 18px; opacity: 0.5; }
+.pcard__social { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.pcard__foot { display: grid; gap: var(--space-3); justify-items: center; text-align: center; padding-top: var(--space-6); border-top: 1px solid color-mix(in srgb, var(--p-soft) 60%, transparent); font-size: var(--fs-xs); }
+.pcard__foot > a { font-size: var(--fs-base); font-weight: 600; }
+.pcard__foot p a:hover, .pcard__foot > a:hover { text-decoration: underline; }
