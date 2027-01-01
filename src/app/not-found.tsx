@@ -1,7 +1,9 @@
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { ButtonLink } from "@/components/ui/primitives";
 
 export default function NotFound() {
   return (
+    <SiteChrome>
     <section className="section">
       <div className="container cta-final">
         <p className="eyebrow">404</p>
@@ -13,5 +15,6 @@ export default function NotFound() {
         </div>
       </div>
     </section>
+    </SiteChrome>
   );
 }
